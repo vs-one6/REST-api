@@ -1,0 +1,10 @@
+POST http://localhost:8080/events
+content-type: application/json
+
+{
+  "Name": "Go Conference",
+  "Description": "A conference about Go programming language.",
+  "Location": "San Francisco, CA",
+  "Date": "2024-09-15T09:00:00Z",
+  "UserID": 1
+}

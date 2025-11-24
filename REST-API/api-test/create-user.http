@@ -1,0 +1,7 @@
+POST http://localhost:8080/signup
+content-type: application/json
+
+{
+  "email": "vishnushaji083@gmail.com",
+  "password": "securepassword123"
+}           
